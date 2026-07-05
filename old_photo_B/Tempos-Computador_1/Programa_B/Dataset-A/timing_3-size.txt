@@ -1,0 +1,6 @@
+Tempo total: 25.260582339 segundos
+Tempo paralelo: 25.237240217 segundos
+Tempo sequencial: 0.023327239 segundos
+Thread 0: 25.237041703 segundos
+Thread 1: 25.062242227 segundos
+Thread 2: 25.196874761 segundos
